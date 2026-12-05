@@ -1,0 +1,13 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "package": {
+    "hexf-parse": {
+      "license_text": []
+    }
+  },
+  "workspace_excludes": [
+    "hexf"
+  ]
+}
